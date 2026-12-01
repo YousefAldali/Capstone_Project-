@@ -1,4 +1,4 @@
-# Wasil Refunds: a bilingual fares-and-refunds assistant for Darb Transit Authority
+# Omni-Ops: a bilingual fares-and-refunds assistant for Darb Transit Authority
 
 Case: **A (fares and refunds)**, SDAIA Academy AE-203 capstone. Built on the course's Darb data and helpers
 (`llm.py`, `darb.py`, `wasil.py`, `data/`, from [SDAIAAcademy/ae-203](https://github.com/SDAIAAcademy/ae-203)).

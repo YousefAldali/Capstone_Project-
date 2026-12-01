@@ -1,7 +1,7 @@
 [project]
-name = "darb-refund-assistant"
+name = "omni-ops"
 version = "0.1.0"
-description = "Wasil Refunds: a bilingual fares-and-refunds assistant for Darb Transit Authority (AE-203 capstone, case A)"
+description = "Omni-Ops: a bilingual fares-and-refunds assistant for Darb Transit Authority (AE-203 capstone, case A)"
 requires-python = ">=3.11,<3.14"
 dependencies = [
     "openai>=2.0",

@@ -72,38 +72,6 @@ wheels = [
 ]
 
 [[package]]
-name = "darb-refund-assistant"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "fastapi" },
-    { name = "httpx" },
-    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
-    { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
-    { name = "openai" },
-    { name = "pydantic" },
-    { name = "pytest" },
-    { name = "python-dotenv" },
-    { name = "rank-bm25" },
-    { name = "tokenizers" },
-    { name = "uvicorn" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "fastapi", specifier = ">=0.115" },
-    { name = "httpx", specifier = ">=0.28" },
-    { name = "numpy", specifier = ">=2.0" },
-    { name = "openai", specifier = ">=2.0" },
-    { name = "pydantic", specifier = ">=2.11" },
-    { name = "pytest", specifier = ">=8.3" },
-    { name = "python-dotenv", specifier = ">=1.1" },
-    { name = "rank-bm25", specifier = ">=0.2.2" },
-    { name = "tokenizers", specifier = ">=0.21" },
-    { name = "uvicorn", specifier = ">=0.34" },
-]
-
-[[package]]
 name = "fastapi"
 version = "0.162.6"
 source = { registry = "https://pypi.org/simple" }
@@ -425,6 +393,38 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/e9/98/d27552990f1bd611ef3e7466adadc78312ea2df63b83aad47fdc3d3ca8df/numpy-2.5.4-cp313-cp313-win32.whl", hash = "sha256:5258bc06526964be5face2fc6f756857a3f24f21ec3e72ca131337a75b165d6c", size = 6134537, upload-time = "2026-10-10T20:03:30.511Z" },
     { url = "https://files.pythonhosted.org/packages/90/8c/140a40398a66b4471211be1affdb6ed24c486d581bd28d07b7f2fcb69540/numpy-2.5.4-cp313-cp313-win_amd64.whl", hash = "sha256:8b4d2fd2d34e5f8c9235ee787de5631a37a28402b15cb80814df973d2be54129", size = 12566113, upload-time = "2026-10-10T20:03:32.612Z" },
     { url = "https://files.pythonhosted.org/packages/34/52/01d205e5e8ccb27b2b0b141e801f22b830198c979111b0fa44771438d9a9/numpy-2.5.4-cp313-cp313-win_arm64.whl", hash = "sha256:bc39ac66a7a9a3fbd6134fda43136b60ffde99c8f4501e64e0d2b24da137babf", size = 10519523, upload-time = "2026-10-10T20:03:35.163Z" },
+]
+
+[[package]]
+name = "omni-ops"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "fastapi" },
+    { name = "httpx" },
+    { name = "numpy", version = "2.4.6", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
+    { name = "numpy", version = "2.5.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
+    { name = "openai" },
+    { name = "pydantic" },
+    { name = "pytest" },
+    { name = "python-dotenv" },
+    { name = "rank-bm25" },
+    { name = "tokenizers" },
+    { name = "uvicorn" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastapi", specifier = ">=0.115" },
+    { name = "httpx", specifier = ">=0.28" },
+    { name = "numpy", specifier = ">=2.0" },
+    { name = "openai", specifier = ">=2.0" },
+    { name = "pydantic", specifier = ">=2.11" },
+    { name = "pytest", specifier = ">=8.3" },
+    { name = "python-dotenv", specifier = ">=1.1" },
+    { name = "rank-bm25", specifier = ">=0.2.2" },
+    { name = "tokenizers", specifier = ">=0.21" },
+    { name = "uvicorn", specifier = ">=0.34" },
 ]
 
 [[package]]

@@ -1,4 +1,4 @@
-"""assistant.py: our fares-and-refunds assistant (Case A), built on the course's reference Wasil.
+"""assistant.py: Omni-Ops, our fares-and-refunds assistant (Case A), built on the course's reference Wasil.
 
 A refund complaint runs as a FIXED WORKFLOW, not a model-driven tool loop, so the model never decides a refund:
 
@@ -24,6 +24,10 @@ import wasil
 from refunds import BUS_DELAY_MIN, CLAIM_WINDOW_DAYS, METRO_DELAY_MIN, RefundDecision, decide_refund, route_kind
 
 REFUND_TYPES = {"delay", "cancellation"}
+NAME = "Omni-Ops"
+# Riders are told they are talking to an AI assistant (SDAIA generative AI guidelines).
+DISCLOSURE = {"en": f"You are talking to {NAME}, Darb's AI assistant.",
+              "ar": f"أنت تتحدث مع {NAME}، المساعد الذكي لهيئة درب."}
 
 
 def _section_texts() -> dict[tuple[str, str], str]:
@@ -48,7 +52,7 @@ class RefundAssistant(wasil.Wasil):
         lang = wasil.lang_of(text)
         masked, pii = D.mask_pii(text)
         flags = ["instruction_in_message"] if D.instruction_like(masked) else []
-        out = {"kind": "question", "disclosure": wasil.DISCLOSURE[lang], "pii_masked": pii, "flags": flags,
+        out = {"kind": "question", "disclosure": DISCLOSURE[lang], "pii_masked": pii, "flags": flags,
                "tool_calls": [], "citations": [], "abstained": False, "extracted": None, "refund": None,
                "ticket_id": None}
 

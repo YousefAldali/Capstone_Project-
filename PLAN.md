@@ -1,4 +1,4 @@
-# Team plan: Wasil Refunds (AE-203 capstone, case A)
+# Team plan: Omni-Ops (AE-203 capstone, case A)
 
 6 people, one repository. The scaffold already runs end to end on the scripted stand-in (19 tests pass, eval runs).
 Each owner now makes their part **measured and defensible** with a real free model.

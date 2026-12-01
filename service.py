@@ -1,4 +1,4 @@
-"""The fares-and-refunds assistant as a web service (from the course's capstone starter).
+"""Omni-Ops, the fares-and-refunds assistant, as a web service (from the course's capstone starter).
 
 Run:  uv run uvicorn service:app
 Settings come from the environment (see Settings); nothing is hard-coded.
@@ -60,7 +60,7 @@ def build_assistant(settings: Settings) -> RefundAssistant:
 def make_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or Settings.from_env()
     assistant = build_assistant(settings)
-    app = FastAPI(title="Wasil")
+    app = FastAPI(title="Omni-Ops")
 
     @app.get("/health")
     def health() -> dict:
