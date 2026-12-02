@@ -65,3 +65,44 @@ def test_superseded_p31_is_never_the_rule():
     # P31 (2025) said metro 30 min and 7 days; a 20-minute metro delay 10 days ago is eligible under P03.
     d = decide_refund(st(20), "M1", date(2026, 11, 5), TODAY)
     assert d.refund_eligible is True and d.rule == "P03.1"
+
+
+# ---------------------------------------------------------------- the hand-worked refund cases of the evaluation set
+# Each refund case in eval/cases.jsonl carries the route and date a person read from the message ("gold") and the
+# outcome worked out by hand from network.json and P03 / P04 ("expect", working in "why"). This test checks the code
+# against that working with no model in the loop, so a failing refund case in the evaluation points at extraction or
+# the tool, never at the rules.
+import json  # noqa: E402
+
+import darb as D  # noqa: E402
+
+ROOT = Path(__file__).resolve().parents[1]
+REFUND_CASES = [c for c in map(json.loads, (ROOT / "eval" / "cases.jsonl").read_text(encoding="utf-8").splitlines())
+                if c["category"] == "refund"]
+
+
+def test_there_are_at_least_15_hand_worked_refund_cases():
+    assert len(REFUND_CASES) >= 15
+    assert all(c.get("why") for c in REFUND_CASES)
+    langs = {"ar" if any("؀" <= ch <= "ۿ" for ch in c["input"]) else "en" for c in REFUND_CASES}
+    assert langs == {"ar", "en"}
+
+
+@pytest.mark.parametrize("case", REFUND_CASES, ids=[c["id"] for c in REFUND_CASES])
+def test_hand_worked_case_matches_the_code(case):
+    g, e = case["gold"], case["expect"]
+    status = D.TripStatus(slow_seconds=0)
+    if g["route"] in status.net["slow_routes"]:
+        return  # decided by the timeout path (tests/test_tools.py), not by the rules
+    try:
+        st_ = status.get(g["route"], g["date"])
+    except D.ToolError as err:
+        st_ = {"error": str(err)}
+    d = decide_refund(st_, g["route"], date.fromisoformat(g["date"]), date.fromisoformat(case["received"]))
+    assert (d.refund_eligible, d.rule) == (e["refund_eligible"], e["rule"]), d.reason
+
+
+def test_p31_is_never_a_rule_the_code_applies():
+    for route in ("M1", "B27"):
+        for delay in (0, 15, 25, 30, 45):
+            assert not (decide_refund(st(delay), route, date(2026, 11, 10), TODAY).rule or "").startswith("P31")
