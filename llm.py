@@ -49,6 +49,9 @@ PROVIDER = os.getenv("LLM_PROVIDER") or ("openrouter" if os.getenv("OPENROUTER_A
 MODEL = os.getenv("LLM_MODEL") or PROVIDERS[PROVIDER]["model"]
 FALLBACKS = [m for m in os.getenv("LLM_FALLBACKS", "google/gemma-4-26b-a4b-it:free,nvidia/nemotron-3-ultra-550b-a55b:free").split(",") if m]
 USE_CACHE = os.getenv("LLM_CACHE", "1") == "1"
+# Reasoning models (Gemma 4, Qwen 3...) think before they answer. For short JSON or a grounded reply that thinking
+# costs most of the output tokens and seconds; "none" turns it off on servers that accept the field (Ollama >= 0.12).
+REASONING_EFFORT = os.getenv("LLM_REASONING_EFFORT") or None
 QUICK = os.getenv("DARB_QUICK", "0") == "1"
 
 
@@ -163,6 +166,8 @@ def complete(messages: list[dict], *, model: str | None = None, provider: str | 
 
     provider = provider or PROVIDER
     model = model or (MODEL if provider == PROVIDER else PROVIDERS[provider]["model"])
+    if REASONING_EFFORT and provider != "scripted":
+        extra.setdefault("reasoning_effort", REASONING_EFFORT)
     kw = {k: v for k, v in dict(tools=tools, response_format=response_format, max_tokens=max_tokens, **extra).items()
           if v is not None}
     t0 = time.perf_counter()
