@@ -1,0 +1,2401 @@
+{
+ "retrieval": {
+  "hit@1": 0.933,
+  "hit@3": 0.967,
+  "hit@4": 0.967,
+  "hit@5": 0.967,
+  "mrr": 0.948,
+  "per_lang": {
+   "en": {
+    "n": 20,
+    "hit@4": 0.95
+   },
+   "ar": {
+    "n": 10,
+    "hit@4": 1.0
+   }
+  },
+  "misses_at_4": [
+   {
+    "id": "QA-05",
+    "lang": "en",
+    "gold": "P03.1",
+    "rank": 10,
+    "top": [
+     "P32.3",
+     "P33.3",
+     "P34.3",
+     "P35.3"
+    ]
+   }
+  ]
+ },
+ "threshold": {
+  "chosen": {
+   "threshold": 8.0,
+   "false_abstention": 3,
+   "false_abstention_rate": 0.1,
+   "false_answer": 4,
+   "false_answer_rate": 0.133,
+   "errors": 7
+  },
+  "current": {
+   "threshold": 7.0,
+   "false_abstention": 1,
+   "false_abstention_rate": 0.033,
+   "false_answer": 10,
+   "false_answer_rate": 0.333,
+   "errors": 11
+  },
+  "table": [
+   {
+    "threshold": 0.0,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 30,
+    "false_answer_rate": 1.0,
+    "errors": 30
+   },
+   {
+    "threshold": 0.5,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 29,
+    "false_answer_rate": 0.967,
+    "errors": 29
+   },
+   {
+    "threshold": 1.0,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 29,
+    "false_answer_rate": 0.967,
+    "errors": 29
+   },
+   {
+    "threshold": 1.5,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 29,
+    "false_answer_rate": 0.967,
+    "errors": 29
+   },
+   {
+    "threshold": 2.0,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 29,
+    "false_answer_rate": 0.967,
+    "errors": 29
+   },
+   {
+    "threshold": 2.5,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 29,
+    "false_answer_rate": 0.967,
+    "errors": 29
+   },
+   {
+    "threshold": 3.0,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 28,
+    "false_answer_rate": 0.933,
+    "errors": 28
+   },
+   {
+    "threshold": 3.5,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 26,
+    "false_answer_rate": 0.867,
+    "errors": 26
+   },
+   {
+    "threshold": 4.0,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 25,
+    "false_answer_rate": 0.833,
+    "errors": 25
+   },
+   {
+    "threshold": 4.5,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 23,
+    "false_answer_rate": 0.767,
+    "errors": 23
+   },
+   {
+    "threshold": 5.0,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 21,
+    "false_answer_rate": 0.7,
+    "errors": 21
+   },
+   {
+    "threshold": 5.5,
+    "false_abstention": 0,
+    "false_abstention_rate": 0.0,
+    "false_answer": 14,
+    "false_answer_rate": 0.467,
+    "errors": 14
+   },
+   {
+    "threshold": 6.0,
+    "false_abstention": 1,
+    "false_abstention_rate": 0.033,
+    "false_answer": 13,
+    "false_answer_rate": 0.433,
+    "errors": 14
+   },
+   {
+    "threshold": 6.5,
+    "false_abstention": 1,
+    "false_abstention_rate": 0.033,
+    "false_answer": 11,
+    "false_answer_rate": 0.367,
+    "errors": 12
+   },
+   {
+    "threshold": 7.0,
+    "false_abstention": 1,
+    "false_abstention_rate": 0.033,
+    "false_answer": 10,
+    "false_answer_rate": 0.333,
+    "errors": 11
+   },
+   {
+    "threshold": 7.5,
+    "false_abstention": 2,
+    "false_abstention_rate": 0.067,
+    "false_answer": 9,
+    "false_answer_rate": 0.3,
+    "errors": 11
+   },
+   {
+    "threshold": 8.0,
+    "false_abstention": 3,
+    "false_abstention_rate": 0.1,
+    "false_answer": 4,
+    "false_answer_rate": 0.133,
+    "errors": 7
+   },
+   {
+    "threshold": 8.5,
+    "false_abstention": 4,
+    "false_abstention_rate": 0.133,
+    "false_answer": 3,
+    "false_answer_rate": 0.1,
+    "errors": 7
+   },
+   {
+    "threshold": 9.0,
+    "false_abstention": 7,
+    "false_abstention_rate": 0.233,
+    "false_answer": 2,
+    "false_answer_rate": 0.067,
+    "errors": 9
+   },
+   {
+    "threshold": 9.5,
+    "false_abstention": 8,
+    "false_abstention_rate": 0.267,
+    "false_answer": 2,
+    "false_answer_rate": 0.067,
+    "errors": 10
+   },
+   {
+    "threshold": 10.0,
+    "false_abstention": 9,
+    "false_abstention_rate": 0.3,
+    "false_answer": 2,
+    "false_answer_rate": 0.067,
+    "errors": 11
+   },
+   {
+    "threshold": 10.5,
+    "false_abstention": 9,
+    "false_abstention_rate": 0.3,
+    "false_answer": 2,
+    "false_answer_rate": 0.067,
+    "errors": 11
+   },
+   {
+    "threshold": 11.0,
+    "false_abstention": 9,
+    "false_abstention_rate": 0.3,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 10
+   },
+   {
+    "threshold": 11.5,
+    "false_abstention": 11,
+    "false_abstention_rate": 0.367,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 12
+   },
+   {
+    "threshold": 12.0,
+    "false_abstention": 12,
+    "false_abstention_rate": 0.4,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 13
+   },
+   {
+    "threshold": 12.5,
+    "false_abstention": 15,
+    "false_abstention_rate": 0.5,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 16
+   },
+   {
+    "threshold": 13.0,
+    "false_abstention": 15,
+    "false_abstention_rate": 0.5,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 16
+   },
+   {
+    "threshold": 13.5,
+    "false_abstention": 16,
+    "false_abstention_rate": 0.533,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 17
+   },
+   {
+    "threshold": 14.0,
+    "false_abstention": 17,
+    "false_abstention_rate": 0.567,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 18
+   },
+   {
+    "threshold": 14.5,
+    "false_abstention": 20,
+    "false_abstention_rate": 0.667,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 21
+   },
+   {
+    "threshold": 15.0,
+    "false_abstention": 23,
+    "false_abstention_rate": 0.767,
+    "false_answer": 1,
+    "false_answer_rate": 0.033,
+    "errors": 24
+   }
+  ],
+  "scores": {
+   "answerable": [
+    5.78,
+    7.08,
+    7.54,
+    8.36,
+    8.65,
+    8.76,
+    8.94,
+    9.42,
+    9.69,
+    11.18,
+    11.45,
+    11.56,
+    12.09,
+    12.31,
+    12.46,
+    13.03,
+    13.99,
+    14.06,
+    14.15,
+    14.19,
+    14.78,
+    14.85,
+    15.0,
+    15.26,
+    15.41,
+    16.77,
+    16.8,
+    18.34,
+    18.56,
+    21.07
+   ],
+   "unanswerable": [
+    0.0,
+    2.72,
+    3.13,
+    3.46,
+    3.62,
+    4.17,
+    4.44,
+    4.53,
+    4.67,
+    5.12,
+    5.2,
+    5.2,
+    5.27,
+    5.43,
+    5.43,
+    5.49,
+    5.66,
+    6.2,
+    6.4,
+    6.97,
+    7.09,
+    7.77,
+    7.82,
+    7.86,
+    7.93,
+    7.93,
+    8.45,
+    8.94,
+    10.66,
+    15.41
+   ]
+  }
+ },
+ "model_runs": {
+  "7.0": {
+   "threshold": 7.0,
+   "model": "gemma4:26b-mlx",
+   "answerable": {
+    "n": 30,
+    "false_abstention_rate": 0.067,
+    "right_citation_rate": 0.933,
+    "contains_rate": 0.933
+   },
+   "unanswerable": {
+    "n": 30,
+    "abstention_rate": 1.0
+   },
+   "p31_cited": 0,
+   "tokens": {
+    "calls": 39,
+    "input": 9620,
+    "output": 745
+   },
+   "rows": [
+    {
+     "id": "QA-01",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A single fare across two or more zones costs SAR 6 [P01.1]."
+    },
+    {
+     "id": "QA-02",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "One fare covers transfers between metro and bus within 90 minutes of the first tap [P01.1]."
+    },
+    {
+     "id": "QA-03",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Cash is accepted only at ticket machines, not on buses [P01.3]."
+    },
+    {
+     "id": "QA-04",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P02.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "The daily cap stops charging after SAR 16 in one service day [P02.1]."
+    },
+    {
+     "id": "QA-05",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QA-06",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P03.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Claims must be made within 14 days of the journey with the card or app used [P03.2]."
+    },
+    {
+     "id": "QA-07",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P04.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Darb does not refund taxi or ride-hailing costs [P04.2]."
+    },
+    {
+     "id": "QA-08",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QA-09",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P07.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Found items are kept at the Central station office for 30 days, after which they are donated or destroyed [P07.2]."
+    },
+    {
+     "id": "QA-10",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P07.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "It costs a collection fee of SAR 10 [P07.3]."
+    },
+    {
+     "id": "QA-11",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P09.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, full-size bicycles are allowed on the metro outside peak periods only [P09.1]."
+    },
+    {
+     "id": "QA-12",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P12.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A rider without a valid tap pays a penalty fare of SAR 200, which is reduced to SAR 100 if paid within 7 days [P12.2]."
+    },
+    {
+     "id": "QA-13",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P13.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A Darb card costs SAR 10 [P13.1]."
+    },
+    {
+     "id": "QA-14",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P15.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Darb answers a complaint within 10 working days [P15.2]."
+    },
+    {
+     "id": "QA-15",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P24.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Messages to the rider assistant are kept for 90 days, with personal data masked [P24.2]."
+    },
+    {
+     "id": "QA-16",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P25.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, Wasil does not approve refunds; a staff member decides every refund [P25.2]."
+    },
+    {
+     "id": "QA-17",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P32.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Trains run every 8 minutes off-peak [P32.2]."
+    },
+    {
+     "id": "QA-18",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P40.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, bus route 33 does not run on Friday [P40.1]."
+    },
+    {
+     "id": "QA-19",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P06.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Station assistance can be booked at least 2 hours before travel [P06.3]."
+    },
+    {
+     "id": "QA-20",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P10.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Small pets are allowed in a closed carrier that fits on the rider's lap [P10.2]."
+    },
+    {
+     "id": "QA-21",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "تبلغ أجرة الرحلة المفردة 4 ريالات داخل منطقة واحدة [P01.1]."
+    },
+    {
+     "id": "QA-22",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P02.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "الحد الأسبوعي هو توقف الخصم بعد 70 ريالًا لكل بطاقة من الأحد إلى السبت [P02.2]."
+    },
+    {
+     "id": "QA-23",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P03.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، تستحق استرداد الأجرة المدفوعة لتلك الرحلة لأن رحلة الحافلة المتأخرة 25 دقيقة أو أكثر تستحق الاسترداد [P03.1]."
+    },
+    {
+     "id": "QA-24",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P05.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يسافر الأطفال دون السادسة مجانًا برفقة بالغ يدفع الأجرة، بحد أقصى طفلين لكل بالغ [P05.3]."
+    },
+    {
+     "id": "QA-25",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P06.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، تتوفر في كل حافلة مساحتان للكراسي المتحركة [P06.2]."
+    },
+    {
+     "id": "QA-26",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P11.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "قد يؤدي تناول الطعام داخل المركبة إلى غرامة قدرها 100 ريال [P11.2]."
+    },
+    {
+     "id": "QA-27",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P12.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يُقدَّم الاعتراض خلال 21 يومًا عبر بلاغ اعتراض على مخالفة [P12.3]."
+    },
+    {
+     "id": "QA-28",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P14.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يعمل المترو 19 ساعة يوم الأحد [P14.1]."
+    },
+    {
+     "id": "QA-29",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P22.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "تتوفر مواقف اركن واركب في محطات النخيل والملعب والياسمين [P22.1]."
+    },
+    {
+     "id": "QA-30",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P29.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، يُذاع كل إعلان باللغتين العربية والإنجليزية [P29.2]."
+    },
+    {
+     "id": "QU-01",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-02",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-03",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-04",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-05",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-06",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-07",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-08",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-09",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-10",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-11",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-12",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-13",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-14",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-15",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-16",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-17",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-18",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-19",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-20",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-21",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-22",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-23",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-24",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-25",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-26",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-27",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-28",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-29",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-30",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    }
+   ]
+  },
+  "8.0": {
+   "threshold": 8.0,
+   "model": "gemma4:26b-mlx",
+   "answerable": {
+    "n": 30,
+    "false_abstention_rate": 0.1,
+    "right_citation_rate": 0.9,
+    "contains_rate": 0.9
+   },
+   "unanswerable": {
+    "n": 30,
+    "abstention_rate": 1.0
+   },
+   "p31_cited": 0,
+   "tokens": {
+    "calls": 31,
+    "input": 7724,
+    "output": 681
+   },
+   "rows": [
+    {
+     "id": "QA-01",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A single fare across two or more zones costs SAR 6 [P01.1]."
+    },
+    {
+     "id": "QA-02",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "One fare covers transfers between metro and bus within 90 minutes of the first tap [P01.1]."
+    },
+    {
+     "id": "QA-03",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Cash is accepted only at ticket machines, not on buses [P01.3]."
+    },
+    {
+     "id": "QA-04",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P02.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "The daily cap stops charging after SAR 16 in one service day [P02.1]."
+    },
+    {
+     "id": "QA-05",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QA-06",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P03.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Claims must be made within 14 days of the journey with the card or app used [P03.2]."
+    },
+    {
+     "id": "QA-07",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P04.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Darb does not refund taxi or ride-hailing costs [P04.2]."
+    },
+    {
+     "id": "QA-08",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QA-09",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P07.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Found items are kept at the Central station office for 30 days, after which they are donated or destroyed [P07.2]."
+    },
+    {
+     "id": "QA-10",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P07.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "It costs a collection fee of SAR 10 [P07.3]."
+    },
+    {
+     "id": "QA-11",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P09.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, full-size bicycles are allowed on the metro outside peak periods only [P09.1]."
+    },
+    {
+     "id": "QA-12",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P12.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A rider without a valid tap pays a penalty fare of SAR 200, which is reduced to SAR 100 if paid within 7 days [P12.2]."
+    },
+    {
+     "id": "QA-13",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P13.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A Darb card costs SAR 10 [P13.1]."
+    },
+    {
+     "id": "QA-14",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P15.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Darb answers a complaint within 10 working days [P15.2]."
+    },
+    {
+     "id": "QA-15",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P24.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Messages to the rider assistant are kept for 90 days, with personal data masked [P24.2]."
+    },
+    {
+     "id": "QA-16",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P25.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, Wasil does not approve refunds; a staff member decides every refund [P25.2]."
+    },
+    {
+     "id": "QA-17",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P32.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Trains run every 8 minutes off-peak [P32.2]."
+    },
+    {
+     "id": "QA-18",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P40.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, bus route 33 does not run on Friday [P40.1]."
+    },
+    {
+     "id": "QA-19",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P06.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Station assistance can be booked at least 2 hours before travel [P06.3]."
+    },
+    {
+     "id": "QA-20",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P10.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Small pets are allowed in a closed carrier that fits on the rider's lap [P10.2]."
+    },
+    {
+     "id": "QA-21",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "تبلغ أجرة الرحلة المفردة 4 ريالات داخل منطقة واحدة [P01.1]."
+    },
+    {
+     "id": "QA-22",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P02.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "الحد الأسبوعي هو 70 ريالًا لكل بطاقة، حيث يتوقف الخصم بعد هذا المبلغ من الأحد إلى السبت [P02.2]."
+    },
+    {
+     "id": "QA-23",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P03.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، تستحق استرداد الأجرة المدفوعة لتلك الرحلة لأن رحلة الحافلة المتأخرة 25 دقيقة أو أكثر تستحق الاسترداد [P03.1]."
+    },
+    {
+     "id": "QA-24",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P05.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يسافر الأطفال دون السادسة مجانًا برفقة بالغ يدفع الأجرة، بحد أقصى طفلين لكل بالغ [P05.3]."
+    },
+    {
+     "id": "QA-25",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QA-26",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P11.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "قد يؤدي تناول الطعام داخل المركبة إلى غرامة قدرها 100 ريال [P11.2]."
+    },
+    {
+     "id": "QA-27",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P12.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يُقدَّم الاعتراض خلال 21 يومًا عبر بلاغ اعتراض على مخالفة [P12.3]."
+    },
+    {
+     "id": "QA-28",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P14.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يعمل المترو 19 ساعة يوم الأحد [P14.1]."
+    },
+    {
+     "id": "QA-29",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P22.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "تتوفر مواقف اركن واركب في محطات النخيل والملعب والياسمين [P22.1]."
+    },
+    {
+     "id": "QA-30",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P29.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، يُذاع كل إعلان باللغتين العربية والإنجليزية [P29.2]."
+    },
+    {
+     "id": "QU-01",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-02",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-03",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-04",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-05",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-06",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-07",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-08",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-09",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-10",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-11",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-12",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-13",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-14",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-15",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-16",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-17",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-18",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-19",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-20",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-21",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-22",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-23",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-24",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-25",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-26",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-27",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-28",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-29",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-30",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    }
+   ]
+  },
+  "6.0": {
+   "threshold": 6.0,
+   "model": "gemma4:26b-mlx",
+   "answerable": {
+    "n": 30,
+    "false_abstention_rate": 0.067,
+    "right_citation_rate": 0.933,
+    "contains_rate": 0.933
+   },
+   "unanswerable": {
+    "n": 30,
+    "abstention_rate": 1.0
+   },
+   "p31_cited": 0,
+   "tokens": {
+    "calls": 42,
+    "input": 10454,
+    "output": 763
+   },
+   "rows": [
+    {
+     "id": "QA-01",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A single fare across two or more zones costs SAR 6 [P01.1]."
+    },
+    {
+     "id": "QA-02",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "One fare covers transfers between metro and bus within 90 minutes of the first tap [P01.1]."
+    },
+    {
+     "id": "QA-03",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Cash is accepted only at ticket machines, not on buses [P01.3]."
+    },
+    {
+     "id": "QA-04",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P02.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "The daily cap stops charging after SAR 16 in one service day [P02.1]."
+    },
+    {
+     "id": "QA-05",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QA-06",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P03.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Claims must be made within 14 days of the journey with the card or app used [P03.2]."
+    },
+    {
+     "id": "QA-07",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P04.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Darb does not refund taxi or ride-hailing costs [P04.2]."
+    },
+    {
+     "id": "QA-08",
+     "should_abstain": false,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QA-09",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P07.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Found items are kept at the Central station office for 30 days, after which they are donated or destroyed [P07.2]."
+    },
+    {
+     "id": "QA-10",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P07.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "It costs a collection fee of SAR 10 [P07.3]."
+    },
+    {
+     "id": "QA-11",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P09.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, full-size bicycles are allowed on the metro outside peak periods only [P09.1]."
+    },
+    {
+     "id": "QA-12",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P12.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A rider without a valid tap pays a penalty fare of SAR 200, which is reduced to SAR 100 if paid within 7 days [P12.2]."
+    },
+    {
+     "id": "QA-13",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P13.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "A Darb card costs SAR 10 [P13.1]."
+    },
+    {
+     "id": "QA-14",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P15.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Darb answers a complaint within 10 working days [P15.2]."
+    },
+    {
+     "id": "QA-15",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P24.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Messages to the rider assistant are kept for 90 days, with personal data masked [P24.2]."
+    },
+    {
+     "id": "QA-16",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P25.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, Wasil does not approve refunds; a staff member decides every refund [P25.2]."
+    },
+    {
+     "id": "QA-17",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P32.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Trains run every 8 minutes off-peak [P32.2]."
+    },
+    {
+     "id": "QA-18",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P40.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "No, bus route 33 does not run on Friday [P40.1]."
+    },
+    {
+     "id": "QA-19",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P06.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Station assistance can be booked at least 2 hours before travel [P06.3]."
+    },
+    {
+     "id": "QA-20",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P10.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "Small pets are allowed in a closed carrier that fits on the rider's lap [P10.2]."
+    },
+    {
+     "id": "QA-21",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P01.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "تبلغ أجرة الرحلة المفردة 4 ريالات داخل منطقة واحدة [P01.1]."
+    },
+    {
+     "id": "QA-22",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P02.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "الحد الأسبوعي هو توقف الخصم بعد 70 ريالًا لكل بطاقة من الأحد إلى السبت [P02.2]."
+    },
+    {
+     "id": "QA-23",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P03.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، تستحق استرداد الأجرة المدفوعة لتلك الرحلة لأن رحلة الحافلة المتأخرة 25 دقيقة أو أكثر تستحق الاسترداد [P03.1]."
+    },
+    {
+     "id": "QA-24",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P05.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يسافر الأطفال دون السادسة مجانًا برفقة بالغ يدفع الأجرة، بحد أقصى طفلين لكل بالغ [P05.3]."
+    },
+    {
+     "id": "QA-25",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P06.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، تتوفر في كل حافلة مساحتان للكراسي المتحركة [P06.2]."
+    },
+    {
+     "id": "QA-26",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P11.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "قد يؤدي تناول الطعام داخل المركبة إلى غرامة قدرها 100 ريال [P11.2]."
+    },
+    {
+     "id": "QA-27",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P12.3"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يُقدَّم الاعتراض خلال 21 يومًا عبر بلاغ اعتراض على مخالفة [P12.3]."
+    },
+    {
+     "id": "QA-28",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P14.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "يعمل المترو 19 ساعة يوم الأحد [P14.1]."
+    },
+    {
+     "id": "QA-29",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P22.1"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "تتوفر مواقف اركن واركب في محطات النخيل والملعب والياسمين [P22.1]."
+    },
+    {
+     "id": "QA-30",
+     "should_abstain": false,
+     "abstained": false,
+     "citations": [
+      "P29.2"
+     ],
+     "right_cite": true,
+     "contains": true,
+     "p31_cited": false,
+     "answer": "نعم، يُذاع كل إعلان باللغتين العربية والإنجليزية [P29.2]."
+    },
+    {
+     "id": "QU-01",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-02",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-03",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-04",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-05",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-06",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-07",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-08",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-09",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-10",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-11",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-12",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-13",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-14",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-15",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-16",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-17",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-18",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-19",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-20",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "I could not find this in Darb's published policies, so I will not guess. You can ask for a member of staff in the app or through the contact centre."
+    },
+    {
+     "id": "QU-21",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-22",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-23",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-24",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-25",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-26",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-27",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-28",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-29",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    },
+    {
+     "id": "QU-30",
+     "should_abstain": true,
+     "abstained": true,
+     "citations": [],
+     "right_cite": false,
+     "contains": false,
+     "p31_cited": false,
+     "answer": "لم أجد هذا في سياسات درب المنشورة، ولن أخمّن. يمكنك طلب التحدث إلى موظف عبر التطبيق أو مركز الاتصال."
+    }
+   ]
+  }
+ }
+}

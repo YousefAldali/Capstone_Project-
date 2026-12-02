@@ -26,7 +26,7 @@ decided only in `refunds.py`, and the reply about a refund is a template that ci
 
 | # | Part | Where it is | Evidence |
 |---|---|---|---|
-| 1 | Extraction and routing | `extraction.py`, `prompts/extract_v1.txt`, `tests/test_extraction.py` | `reports/extraction.json`: valid-output rate on the 300 messages, by language, old vs new; router confusion counts |
+| 1 | Extraction and routing | `extraction.py`, `prompts/extract_v1.txt`, `tests/test_extraction.py` | README: valid output 47 of 47 and fields 2 → 14 of 15 by language (Run 1 vs Run 2); router 300 of 300. To do: run `analysis/measure_extraction.py` to the end (300 messages) |
 | 2 | Tools | `tests/test_tools.py`, `analysis/compare_tool_loop.py` | every listed error tested; `reports/tool_loop.json` (fixed workflow vs tool loop) |
 | 3 | Refund rules | `refunds.py`, 22 hand-worked cases in `eval/cases.jsonl`, `tests/test_refunds.py` | every case's working in `why`, checked against the code with no model; concession question in README |
 | 4 | Grounding and abstention | `analysis/measure_grounding.py`, `tests/test_grounding.py` | hit@k / MRR; threshold sweep with both error rates; 7.0 kept; P31 never cited |

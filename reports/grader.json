@@ -1,0 +1,42 @@
+{
+ "provider": "local",
+ "model": "gemma4:26b-mlx",
+ "grader_prompt": "You are a strict grader of faithfulness. An answer is faithful when every claim and every number in it appears in the passage. Anything the passage does not state, even if true elsewhere, makes it unfaithful. Reply with one JSON object and nothing else: {\"verdict\": \"PASS\" or \"FAIL\", \"reason\": \"one sentence\"}.",
+ "passage first": {
+  "n": 30,
+  "unparsed": 0,
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "pass_pass": 18,
+  "fail_fail": 12,
+  "label_pass_grader_fail": 0,
+  "label_fail_grader_pass": 0,
+  "per_kind": {
+   "faithful": "18 of 18",
+   "wrong_number": "6 of 6",
+   "unsupported_addition": "6 of 6"
+  },
+  "disagreements": []
+ },
+ "answer first": {
+  "n": 30,
+  "unparsed": 0,
+  "agreement": 1.0,
+  "kappa": 1.0,
+  "pass_pass": 18,
+  "fail_fail": 12,
+  "label_pass_grader_fail": 0,
+  "label_fail_grader_pass": 0,
+  "per_kind": {
+   "faithful": "18 of 18",
+   "wrong_number": "6 of 6",
+   "unsupported_addition": "6 of 6"
+  },
+  "disagreements": []
+ },
+ "tokens": {
+  "calls": 60,
+  "input": 8906,
+  "output": 1046
+ }
+}
