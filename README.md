@@ -423,3 +423,5 @@ We would like to thank SDAIA Academy and our instructor for the course materials
 - Abdullah Faisal Alsehli ([@abdullahf-77](https://github.com/abdullahf-77))
 - Osamah Alhussain ([@osamahalhussain](https://github.com/osamahalhussain))
 - Fahad Sultan Alosaimi ([@fahadalosaimi](https://github.com/fahadalosaimi))
+- Khalid Ahmed Alzahrani ([@AlzhKhalid](https://github.com/fahadalosaimi))
+- Nawaf Sulaiman Alsaawy ([@N-11-N]((https://github.com/N-11-N))
