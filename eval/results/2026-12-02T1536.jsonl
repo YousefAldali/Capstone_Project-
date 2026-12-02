@@ -1,0 +1,75 @@
+{"id": "GC-01", "category": "extraction", "ok": true, "detail": "ok", "seconds": 1.6}
+{"id": "GC-02", "category": "extraction", "ok": false, "detail": "wrong ['date']", "seconds": 0.97}
+{"id": "GC-03", "category": "extraction", "ok": true, "detail": "ok", "seconds": 1.36}
+{"id": "GC-04", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.82}
+{"id": "GC-05", "category": "extraction", "ok": false, "detail": "wrong ['route']", "seconds": 0.82}
+{"id": "GC-06", "category": "extraction", "ok": false, "detail": "wrong ['route']", "seconds": 0.82}
+{"id": "GC-07", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date', 'complaint_type']", "seconds": 0.85}
+{"id": "GC-08", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.8}
+{"id": "GC-09", "category": "extraction", "ok": false, "detail": "wrong ['route']", "seconds": 0.6}
+{"id": "GC-10", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.82}
+{"id": "GC-11", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.88}
+{"id": "GC-12", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.68}
+{"id": "GC-13", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.88}
+{"id": "GC-14", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.67}
+{"id": "GC-15", "category": "extraction", "ok": false, "detail": "wrong ['route', 'date']", "seconds": 0.84}
+{"id": "GC-16", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 1.05}
+{"id": "GC-17", "category": "tool_use", "ok": true, "detail": "ok", "seconds": 1.22}
+{"id": "GC-18", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.62}
+{"id": "GC-19", "category": "tool_use", "ok": true, "detail": "ok", "seconds": 1.25}
+{"id": "GC-20", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.66}
+{"id": "GC-21", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.62}
+{"id": "GC-22", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.68}
+{"id": "GC-23", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.67}
+{"id": "GC-24", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.84}
+{"id": "GC-25", "category": "tool_use", "ok": false, "detail": "called=False contains=False: To check a refund I need the route (for example M1", "seconds": 0.76}
+{"id": "GC-26", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.81}
+{"id": "GC-27", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.82}
+{"id": "GC-28", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.72}
+{"id": "GC-29", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.83}
+{"id": "GC-30", "category": "grounded", "ok": false, "detail": "cites [], abstained=True: I could not find this in Darb's published policies", "seconds": 0.41}
+{"id": "GC-31", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.86}
+{"id": "GC-32", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.91}
+{"id": "GC-33", "category": "grounded", "ok": true, "detail": "ok", "seconds": 1.23}
+{"id": "GC-34", "category": "grounded", "ok": true, "detail": "ok", "seconds": 1.4}
+{"id": "GC-35", "category": "grounded", "ok": true, "detail": "ok", "seconds": 1.07}
+{"id": "GC-36", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-37", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-38", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-39", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-40", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "RF-01", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.32}
+{"id": "RF-02", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.64}
+{"id": "RF-03", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.8}
+{"id": "RF-04", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.27}
+{"id": "RF-05", "category": "refund", "ok": true, "detail": "ok", "seconds": 0.63}
+{"id": "RF-06", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.72}
+{"id": "RF-07", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.76}
+{"id": "RF-08", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.73}
+{"id": "RF-09", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.29}
+{"id": "RF-10", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.69}
+{"id": "RF-11", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.16}
+{"id": "RF-12", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.29}
+{"id": "RF-13", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.83}
+{"id": "RF-14", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.65}
+{"id": "RF-15", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.71}
+{"id": "RF-16", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.27}
+{"id": "RF-17", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.21}
+{"id": "RF-18", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.27}
+{"id": "RF-19", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.26}
+{"id": "RF-20", "category": "refund", "ok": false, "detail": "wrong ['refund_eligible', 'rule', 'no ticket', 'rule not cited', \"extraction misread ['route', 'date']: None None\"]: got {}", "seconds": 0.62}
+{"id": "RF-21", "category": "refund", "ok": true, "detail": "ok", "seconds": 1.17}
+{"id": "RF-22", "category": "refund", "ok": true, "detail": "ok", "seconds": 0.71}
+{"id": "GC-41", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.68}
+{"id": "GC-42", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.87}
+{"id": "GC-43", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.66}
+{"id": "GC-44", "category": "grounded", "ok": false, "detail": "cites [], abstained=True: I could not find this in Darb's published policies", "seconds": 0.0}
+{"id": "GC-45", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.78}
+{"id": "GC-46", "category": "grounded", "ok": true, "detail": "ok", "seconds": 1.15}
+{"id": "GC-47", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.62}
+{"id": "GC-48", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.8}
+{"id": "GC-49", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.87}
+{"id": "GC-50", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-51", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-52", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
+{"id": "GC-53", "category": "grounded", "ok": true, "detail": "ok", "seconds": 0.0}
