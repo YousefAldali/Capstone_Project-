@@ -51,16 +51,24 @@ Settings (environment): `LLM_PROVIDER` (`openrouter` | `local` | `scripted`), `L
 
 ```mermaid
 flowchart TD
-    A[Rider Request] --> B[Safety Checks]
-    B --> C[Structured Extraction]
-    C --> D{Request Type}
-    D -->|Refund| E[Trip Status]
-    E --> F[Policy-Based Decision]
-    F --> G[Ticket Creation]
-    D -->|Fare Question| H[Hybrid Retrieval]
-    H --> I[Citation Validation]
+    A[Rider Request] --> B["Safety Checks<br/>mask PII, flag instructions"]
+    B --> D{Request Type}
+
+    D -->|Refund| C[Structured Extraction]
+    C -->|fails| Q[Human Queue]
+    C --> E[Trip Status]
+    E --> F["Refund Decision<br/>code: P03/P04"]
+    F --> G[Ticket + Template Reply]
+
+    D -->|Question| H[Hybrid Retrieval]
+    H --> I{"Score ok +<br/>citations valid?"}
+    I -->|no| ABS[Abstain]
+    I -->|yes| OK[Grounded Answer]
+
     G --> J[Output Safety Check]
-    I --> J
+    OK --> J
+    ABS --> J
+    Q --> J
     J --> K[Final Response]
 ```
 
