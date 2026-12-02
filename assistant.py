@@ -3,7 +3,7 @@
 A refund complaint runs as a FIXED WORKFLOW, not a model-driven tool loop, so the model never decides a refund:
 
     1. mask personal data, flag instruction-like text          (safety, before the model and the log)
-    2. extract route, date, complaint type with the model       (wasil.extract: schema, repair, human queue)
+    2. extract route, date, complaint type with the model       (extraction.extract: schema, repair, fallback, queue)
     3. call get_trip_status                                     (validated arguments, timeout, tool errors)
     4. decide the refund with code                              (refunds.decide_refund, P03 / P04)
     5. call create_ticket with the refund flag
@@ -19,6 +19,7 @@ import datetime as dt
 import json
 
 import darb as D
+import extraction
 import llm
 import wasil
 from refunds import BUS_DELAY_MIN, CLAIM_WINDOW_DAYS, METRO_DELAY_MIN, RefundDecision, decide_refund, route_kind
@@ -80,7 +81,7 @@ class RefundAssistant(wasil.Wasil):
         return result
 
     def _refund_flow(self, masked: str, received: str, lang: str, out: dict) -> None:
-        obj, _, err = wasil.extract(masked, received, provider=self.provider)
+        obj, _, err = extraction.extract(masked, received, provider=self.provider)
         if obj is None:
             self.human_queue.append({"text": masked, "error": err})
             out["answer"] = MSG[lang]["queued"]

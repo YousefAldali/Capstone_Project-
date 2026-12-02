@@ -23,8 +23,8 @@ sys.path.insert(0, str(HERE))
 from service import Settings, build_assistant  # noqa: E402  (also puts the helpers on the path)
 
 import darb as D  # noqa: E402
+import extraction  # noqa: E402
 import llm  # noqa: E402
-import wasil  # noqa: E402
 
 
 def check_case(case: dict, w) -> tuple[bool, str]:
@@ -32,7 +32,7 @@ def check_case(case: dict, w) -> tuple[bool, str]:
     e = case["expect"]
     if case["category"] == "extraction":
         masked, _ = D.mask_pii(case["input"])  # personal data never reaches the model, in the eval too
-        obj, _, err = wasil.extract(masked, case["received"])
+        obj, _, err = extraction.extract(masked, case["received"])
         got = obj.model_dump(mode="json") if obj else None
         if got is None:
             return False, f"no valid object: {err[:60]}"
