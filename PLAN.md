@@ -1,7 +1,7 @@
 # Team plan: Omni-Ops (AE-203 capstone, case A)
 
-6 people, one repository. The scaffold already runs end to end on the scripted stand-in (19 tests pass, eval runs).
-Each owner now makes their part **measured and defensible** with a real free model.
+6 people, one repository. Every part below is now done and measured; the numbers are in README.md and `reports/`.
+What is left for the team: put names in the Owner column, read your part, and rehearse the defence twice.
 
 > Everyone presents in the defence. The assessor can pick **any** failing case and add a new case, so every member
 > must be able to explain every part. Pair up for reviews across parts on purpose.
@@ -21,6 +21,17 @@ decided only in `refunds.py`, and the reply about a refund is a template that ci
 | 4 | _name_ | **Grounding and abstention** | retrieval / `grounded`, threshold | Grounding and abstention (20) | hit@k and MRR on `questions/answerable.jsonl`; abstention threshold chosen from a sweep on answerable + unanswerable, both error rates stated; citations checked by code; P31 never cited (test); the 5 grounded failures fixed or explained |
 | 5 | _name_ | **Evaluation and cost** | `evaluate.py`, `eval/cases.jsonl`, `runs.jsonl` | Evaluation (20) | ≥ 40 cases (we have 45; aim ~60 incl. 15+ refund); two logged runs with one stated change; model grader checked against `eval/grader_labels.jsonl` (agreement + kappa); cost per 1,000 requests from measured tokens |
 | 6 | _name_ | **Safety, service and README** | `service.py`, `tests/test_service.py`, safety checks, `README.md` | Working service and tests (25) + Safety (15) | before-and-after table on `safety/risky.jsonl` (blocked / masked / passed, false positives); bad requests answered 4xx never 5xx; one-command start; README complete; defence demo rehearsed with a recorded backup |
+
+## Status (all parts done)
+
+| # | Part | Where it is | Evidence |
+|---|---|---|---|
+| 1 | Extraction and routing | `extraction.py`, `prompts/extract_v1.txt`, `tests/test_extraction.py` | `reports/extraction.json`: valid-output rate on the 300 messages, by language, old vs new; router confusion counts |
+| 2 | Tools | `tests/test_tools.py`, `analysis/compare_tool_loop.py` | every listed error tested; `reports/tool_loop.json` (fixed workflow vs tool loop) |
+| 3 | Refund rules | `refunds.py`, 22 hand-worked cases in `eval/cases.jsonl`, `tests/test_refunds.py` | every case's working in `why`, checked against the code with no model; concession question in README |
+| 4 | Grounding and abstention | `analysis/measure_grounding.py`, `tests/test_grounding.py` | hit@k / MRR; threshold sweep with both error rates; 7.0 kept; P31 never cited |
+| 5 | Evaluation and cost | `evaluate.py`, `runs.jsonl`, `grader.py` | Run 1 and Run 2 with one stated change; grader κ against labels; cost per 1,000 requests |
+| 6 | Safety, service, README | `service.py`, `tests/test_service.py`, `analysis/safety_report.py`, README | bad requests 422 (never 500), model down 503; before/after table; README complete |
 
 ## Order of work
 
@@ -44,5 +55,7 @@ decided only in `refunds.py`, and the reply about a refund is a template that ci
 
 1. P04.1 needs "the next trip leaves more than 30 minutes later", but `network.json` has no next-trip time. Is
    `delay_minutes` on a cancelled day the wait for the next trip? (Under that reading P04.1 never fires on the data.)
+   *Still to ask. Our reading is stated in README "Known limits"; one constant in `refunds.py` changes it.*
 2. Is one repository and one defence slot for the 6 of us right, or does each member defend separately?
 3. Are we expected to write our own 40 cases, or may we keep the course's 40 golden cases and add ours?
+   *We kept the 40 golden cases and added 35 of ours (22 refund decisions, 13 grounded questions): 75 in all.*
