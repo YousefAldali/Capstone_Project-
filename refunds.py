@@ -19,7 +19,7 @@ CLAIM_WINDOW_DAYS = 14    # P03.2: claims within 14 days of the journey
 CANCEL_GAP_MIN = 30       # P04.1: next trip leaves MORE THAN 30 minutes later
 ANNOUNCED_REASONS = {"planned maintenance", "planned closure"}  # P03.3 (none appear in network.json, 1-15 Nov)
 
-# OPEN QUESTION for the trainer (see PLAN.md): network.json has no "next trip" time. We read `delay_minutes` on a
+# OUR READING (see PLAN.md, "Decisions we made"): network.json has no "next trip" time. We read `delay_minutes` on a
 # day with cancelled trips as the rider's wait for the next trip. Under that reading P04.1 never fires on the
 # supplied data (no cancelled day has more than 30 minutes), and P03.1 then decides on the same minutes.
 CANCELLED_DAY_FALLS_BACK_TO_P03 = True
