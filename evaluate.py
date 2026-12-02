@@ -86,6 +86,8 @@ def main() -> None:
     ap.add_argument("--cases", default=str(HERE / "eval" / "cases.jsonl"))
     ap.add_argument("--note", default="")
     ap.add_argument("--only", default="", help="comma-separated categories to run (the log line says so)")
+    ap.add_argument("--log-scripted", action="store_true",
+                    help="also log a run of the scripted stand-in (off by default: runs.jsonl holds model runs only)")
     args = ap.parse_args()
 
     cases = [json.loads(line) for line in Path(args.cases).read_text(encoding="utf-8").splitlines() if line.strip()]
@@ -136,6 +138,9 @@ def main() -> None:
             "latency_s": {"p50": round(statistics.median(seconds), 2),
                           "p95": round(sorted(seconds)[max(0, int(0.95 * n) - 1)], 2)},
             "failures": [f[0] for f in failures], "note": args.note}
+    if settings.provider == "scripted" and not args.log_scripted:
+        print("scripted stand-in: not logged to runs.jsonl (rules, not a model; --log-scripted to log it anyway)")
+        return
     with (HERE / "runs.jsonl").open("a", encoding="utf-8") as f:
         f.write(json.dumps(line, ensure_ascii=False) + "\n")
     out_dir = HERE / "eval" / "results"
