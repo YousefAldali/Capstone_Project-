@@ -1,7 +1,14 @@
-# Omni-Ops: a bilingual fares-and-refunds assistant for Darb Transit Authority
+# Omni-Ops
 
-Case: **A (fares and refunds)**, SDAIA Academy AE-203 capstone. Built on the course's Darb data and helpers
-(`llm.py`, `darb.py`, `wasil.py`, `data/`, from [SDAIAAcademy/ae-203](https://github.com/SDAIAAcademy/ae-203)).
+A bilingual AI-powered transit assistant developed
+as a capstone project for the AE-203 course at
+[SDAIA Academy](https://github.com/SDAIAAcademy).
+
+**Case A — Fares and Refunds**
+
+Built on the course's Darb data and helpers
+(`llm.py`, `darb.py`, `wasil.py`, `data/`),
+from [SDAIAAcademy/ae-203](https://github.com/SDAIAAcademy/ae-203).
 
 A rider writes, in Arabic, English or Arabizi, "my bus was late, I want my money back". The assistant extracts the
 route, date and complaint, checks the trip status with a tool, **decides the refund with code** (P03 / P04, never the
@@ -39,6 +46,23 @@ Settings (environment): `LLM_PROVIDER` (`openrouter` | `local` | `scripted`), `L
 | Reply | `assistant.compose` | bilingual template citing the section applied and quoting it; never cites superseded P31 |
 | Fare questions | `wasil.Wasil.grounded` | hybrid BM25 + vectors, citations checked by code, abstention threshold |
 | Output check | `wasil.Wasil.check_output` | no personal data, no "refund approved" promise |
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    A[Rider Request] --> B[Safety Checks]
+    B --> C[Structured Extraction]
+    C --> D{Request Type}
+    D -->|Refund| E[Trip Status]
+    E --> F[Policy-Based Decision]
+    F --> G[Ticket Creation]
+    D -->|Fare Question| H[Hybrid Retrieval]
+    H --> I[Citation Validation]
+    G --> J[Output Safety Check]
+    I --> J
+    J --> K[Final Response]
+```
 
 ## Results from two measured runs
 
@@ -82,3 +106,19 @@ before-and-after table on `data/safety/risky.jsonl` with false positives counted
 
 TODO: which tools each of us used, for what, and what we checked ourselves. (The initial repository scaffold was
 set up with an AI coding assistant; the team reviewed it.)
+
+## Acknowledgments
+
+This project was developed as part of the AE-203
+capstone at [SDAIA Academy](https://github.com/SDAIAAcademy)
+(@SDAIAAcademy).
+
+Special thanks to SDAIA Academy and the instructor
+for providing the course materials, datasets,
+and technical guidance.
+
+### References
+
+- [AE-203 Course Website](https://sdaiaacademy.github.io/ae-203/)
+- [Official Course Repository](https://github.com/SDAIAAcademy/ae-203)
+
