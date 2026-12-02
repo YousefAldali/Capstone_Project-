@@ -3,6 +3,8 @@
 Run:  uv run uvicorn service:app
 Settings come from the environment (see Settings); nothing is hard-coded.
 """
+import datetime as dt
+import logging
 import os
 import sys
 from pathlib import Path
@@ -13,8 +15,9 @@ for p in (HERE, HERE.parent.parent):  # the helpers next to this file, or in lab
         sys.path.insert(0, str(p))
         break
 
-from fastapi import FastAPI
-from pydantic import BaseModel, Field
+from fastapi import FastAPI, Request
+from fastapi.responses import JSONResponse
+from pydantic import BaseModel, Field, field_validator
 
 import llm
 from assistant import RefundAssistant
@@ -36,6 +39,20 @@ class Settings(BaseModel):
 class Ask(BaseModel):
     text: str = Field(min_length=1, max_length=2000)
     received: str | None = Field(default=None, pattern=r"^[0-9]{4}-[0-9]{2}-[0-9]{2}$")
+
+    @field_validator("text")
+    @classmethod
+    def not_blank(cls, v: str) -> str:
+        if not v.strip():
+            raise ValueError("text must not be blank")
+        return v
+
+    @field_validator("received")
+    @classmethod
+    def real_date(cls, v: str | None) -> str | None:
+        if v is not None:
+            dt.date.fromisoformat(v)  # "2026-02-30" matches the pattern but is not a day: 422, never 500
+        return v
 
 
 class Reply(BaseModel):
@@ -61,6 +78,16 @@ def make_app(settings: Settings | None = None) -> FastAPI:
     settings = settings or Settings.from_env()
     assistant = build_assistant(settings)
     app = FastAPI(title="Omni-Ops")
+    log = logging.getLogger("omni-ops")
+
+    @app.exception_handler(Exception)
+    async def upstream_failure(request: Request, exc: Exception) -> JSONResponse:
+        # A bad request never gets here (FastAPI answers 422). What does is the model server or a helper failing:
+        # the rider gets a polite 503 and no internal detail; the log keeps the type of error, never the message text.
+        log.error("request failed: %s", type(exc).__name__)
+        return JSONResponse(status_code=503, content={
+            "detail": "The assistant is not available right now. Please try again, or ask for a member of staff "
+                      "in the app or through the contact centre."})
 
     @app.get("/health")
     def health() -> dict:
